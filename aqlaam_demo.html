@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aqlaam - Human Potential Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+            color: #1f2937;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .section-hidden {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .section-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 min-h-screen flex flex-col items-center">
+
+    <!-- Header Section -->
+    <header class="w-full bg-white shadow-lg p-4 sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center px-4">
+            <div class="flex items-center space-x-2">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.835 5.577 9.531 5 8 5c-4.418 0-8 2.239-8 5s3.582 5 8 5c1.531 0 2.835-.577 4-1.253M12 6.253C13.165 5.577 14.469 5 16 5c4.418 0 8 2.239 8 5s-3.582 5-8 5c-1.531 0-2.835-.577-4-1.253" />
+                </svg>
+                <span class="text-2xl font-bold text-gray-800">Aqlaam</span>
+            </div>
+            <nav>
+                <a href="#intro" class="text-gray-600 hover:text-blue-600 px-3 py-2 rounded-lg transition-colors">Intro</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section & Intro -->
+    <main class="w-full max-w-4xl p-6 md:p-10 flex flex-col items-center space-y-12">
+        <section id="intro" class="text-center space-y-4 py-10">
+            <h1 class="text-4xl md:text-5xl font-extrabold text-gray-900 leading-tight">
+                Beyond Grades: Unlocking Human Potential
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 max-w-2xl mx-auto">
+                Aqlaam is a skills intelligence system that detects and maps hidden talent for individuals and for nations.
+            </p>
+            <button id="startDemoBtn" class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-full shadow-lg hover:bg-blue-700 transition-all transform hover:scale-105">
+                See How It Works
+            </button>
+        </section>
+
+        <!-- User Story 1: Sarah, 6-year-old -->
+        <section id="sarah" class="w-full space-y-6 py-12 section-hidden">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">User Profile 1: Sarah, Age 6</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 space-y-6">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 rounded-full p-3 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 100 5.292M15 21H9a2 2 0 01-2-2v-3a2 2 0 012-2h6a2 2 0 012 2v3a2 2 0 01-2 2z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">The Challenge: "Not a Math Kid"</h3>
+                        <p class="text-gray-600">Sarah struggles with traditional math homework and gets poor grades in class, leading her parents and teachers to believe she is not good with numbers.</p>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-6">How Aqlaam Works:</h3>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Gamified Data Ingestion</h4>
+                                <p class="text-gray-600 text-sm">Sarah plays with interactive number puzzles and logic games on the Aqlaam app. These games are designed to be fun, not like a test.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">AI Observation</h4>
+                                <p class="text-gray-600 text-sm">The AI uses **Computer Vision** and **Behavioral Analysis** to observe her problem-solving patterns. It notes that she can instinctively identify number relationships and solve complex puzzles quickly, even if she can't write down the answers on paper.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-200 space-y-4">
+                    <h3 class="text-xl font-bold text-gray-900">Skills Identified:</h3>
+                    <ul class="flex flex-wrap gap-2">
+                        <li class="bg-blue-200 text-blue-800 text-sm font-semibold px-4 py-2 rounded-full">Numerical Reasoning</li>
+                        <li class="bg-purple-200 text-purple-800 text-sm font-semibold px-4 py-2 rounded-full">Spatial Intelligence</li>
+                        <li class="bg-red-200 text-red-800 text-sm font-semibold px-4 py-2 rounded-full">Abstract Thinking</li>
+                    </ul>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900">Aqlaam's Recommendation:</h3>
+                <p class="text-gray-600">Aqlaam recommends a personalized pathway focused on **Applied Mathematics**, using physical tools like building blocks and robotics to nurture her natural abilities. This helps her parents and teachers understand that her talent is not defined by her homework grades, but by her innate ability to see patterns and solve problems.</p>
+            </div>
+        </section>
+
+        <!-- User Story 2: Hamad, 18-year-old -->
+        <section id="hamad" class="w-full space-y-6 py-12 section-hidden">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">User Profile 2: Hamad, Age 18</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 space-y-6">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 rounded-full p-3 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">The Challenge: "Doesn't Fit the Mold"</h3>
+                        <p class="text-gray-600">Hamad excels at creative projects but struggles with traditional academic exams. He has a passion for building things and visual design, but his school's career counselor can't place him in a suitable university program.</p>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-6">How Aqlaam Works:</h3>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Project-Based Assessments</h4>
+                                <p class="text-gray-600 text-sm">Hamad submits a portfolio of his school projects, including presentations and visual designs. He also engages in simulations where he has to design a solution for a real-world problem.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">AI Observation</h4>
+                                <p class="text-gray-600 text-sm">The AI uses **Computer Vision** and **Natural Language Processing (NLP)** to analyze his projects. It detects a high level of **Design Thinking** and **Visual Communication** skills, which were not reflected in his grades.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-200 space-y-4">
+                    <h3 class="text-xl font-bold text-gray-900">Skills Identified:</h3>
+                    <ul class="flex flex-wrap gap-2">
+                        <li class="bg-blue-200 text-blue-800 text-sm font-semibold px-4 py-2 rounded-full">Design Thinking</li>
+                        <li class="bg-purple-200 text-purple-800 text-sm font-semibold px-4 py-2 rounded-full">Creativity</li>
+                        <li class="bg-red-200 text-red-800 text-sm font-semibold px-4 py-2 rounded-full">Visual Communication</li>
+                        <li class="bg-yellow-200 text-yellow-800 text-sm font-semibold px-4 py-2 rounded-full">Abstract Problem-Solving</li>
+                    </ul>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900">Aqlaam's Recommendation:</h3>
+                <p class="text-gray-600">Aqlaam's **Skills Passport** aligns Hamad's skills with a future in **Industrial Design**, **User Experience (UX) Design**, or **Architecture**. This provides a clear, data-driven career path that an academic transcript could never show.</p>
+            </div>
+        </section>
+
+        <!-- User Story 3: Omar, 37-year-old -->
+        <section id="omar" class="w-full space-y-6 py-12 section-hidden">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">User Profile 3: Omar, Age 37</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 space-y-6">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 rounded-full p-3 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-1.282-8.255-3.255m0 0a3.176 3.176 0 010-4.529m0 4.529a3.176 3.176 0 000-4.529m20.505 4.529a3.176 3.176 0 000-4.529m0 4.529a3.176 3.176 0 010-4.529M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">The Challenge: "Stuck in a Job"</h3>
+                        <p class="text-gray-600">Omar has worked in retail for 15 years. He is a reliable employee, but he feels unfulfilled. His passion is fixing things and working with his hands, but he can't put his skills into a formal resume.</p>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-6">How Aqlaam Works:</h3>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">Unstructured Data Input</h4>
+                                <p class="text-gray-600 text-sm">Omar uploads photos and videos of his personal projects—a restored engine, a self-built bike. He also participates in simple simulations where he has to identify a problem with a machine.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">AI Observation</h4>
+                                <p class="text-gray-600 text-sm">The AI uses **Computer Vision** and **Logic Reasoning Models** to detect high-level skills like **Mechanical Aptitude**, **Troubleshooting**, and **Attention to Detail** from his projects.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-200 space-y-4">
+                    <h3 class="text-xl font-bold text-gray-900">Skills Identified:</h3>
+                    <ul class="flex flex-wrap gap-2">
+                        <li class="bg-blue-200 text-blue-800 text-sm font-semibold px-4 py-2 rounded-full">Mechanical Aptitude</li>
+                        <li class="bg-purple-200 text-purple-800 text-sm font-semibold px-4 py-2 rounded-full">Problem-Solving</li>
+                        <li class="bg-red-200 text-red-800 text-sm font-semibold px-4 py-2 rounded-full">Hands-On Resilience</li>
+                        <li class="bg-yellow-200 text-yellow-800 text-sm font-semibold px-4 py-2 rounded-full">Attention to Detail</li>
+                    </ul>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900">Aqlaam's Recommendation:</h3>
+                <p class="text-gray-600">Aqlaam’s **Skills Passport** identifies Omar's hidden potential and provides a re-skilling roadmap towards a more fulfilling career in **Automotive Engineering** or **Industrial Maintenance**. This empowers him to transition from a retail worker to a skilled technician, a vital role for a nation’s economy.</p>
+            </div>
+        </section>
+
+        <!-- User Story 4: Fatima, 50-year-old -->
+        <section id="fatima" class="w-full space-y-6 py-12 section-hidden">
+            <h2 class="text-3xl font-bold text-gray-800 text-center">User Profile 4: Fatima, Age 50</h2>
+            <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-200 space-y-6">
+                <div class="flex items-center space-x-4">
+                    <div class="bg-blue-100 rounded-full p-3 flex items-center justify-center">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 100 5.292M15 21H9a2 2 0 01-2-2v-3a2 2 0 012-2h6a2 2 0 012 2v3a2 2 0 01-2 2z" />
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-gray-900">The Challenge: "No Formal Education"</h3>
+                        <p class="text-gray-600">Fatima has no formal schooling but taught herself to read, write, and communicate in four languages. She has no way to prove these incredible skills to an employer.</p>
+                    </div>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900 mt-6">How Aqlaam Works:</h3>
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-200">
+                    <ul class="space-y-4">
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">User-Submitted Content</h4>
+                                <p class="text-gray-600 text-sm">Fatima submits short voice recordings and written texts in her four languages. She also records a personal statement describing her life experiences.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start space-x-3">
+                            <div class="flex-shrink-0 mt-1">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+                                </svg>
+                            </div>
+                            <div>
+                                <h4 class="font-medium text-gray-800">AI Observation</h4>
+                                <p class="text-gray-600 text-sm">The AI uses **Natural Language Processing (NLP)** to analyze her voice recordings and writing, identifying and validating her linguistic abilities. The AI also analyzes her personal statement for skills like **Resilience**, **Adaptability**, and **Grit**.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-blue-50 p-6 rounded-xl border border-blue-200 space-y-4">
+                    <h3 class="text-xl font-bold text-gray-900">Skills Identified:</h3>
+                    <ul class="flex flex-wrap gap-2">
+                        <li class="bg-blue-200 text-blue-800 text-sm font-semibold px-4 py-2 rounded-full">Multilingualism (4 Languages)</li>
+                        <li class="bg-purple-200 text-purple-800 text-sm font-semibold px-4 py-2 rounded-full">Resilience</li>
+                        <li class="bg-red-200 text-red-800 text-sm font-semibold px-4 py-2 rounded-full">Adaptability</li>
+                        <li class="bg-yellow-200 text-yellow-800 text-sm font-semibold px-4 py-2 rounded-full">Grit</li>
+                    </ul>
+                </div>
+                
+                <h3 class="text-xl font-semibold text-gray-900">Aqlaam's Recommendation:</h3>
+                <p class="text-gray-600">Aqlaam’s **Skills Passport** can be used as a verified portfolio for Fatima to apply for jobs in **Translation**, **Customer Service**, or **Community Management**. Her validated skills now give her a competitive edge that a traditional resume could never provide.</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="w-full bg-white text-center text-gray-500 py-4 mt-auto shadow-inner">
+        &copy; 2023 Aqlaam. All Rights Reserved.
+    </footer>
+
+    <script>
+        const startDemoBtn = document.getElementById('startDemoBtn');
+        const sections = ['sarah', 'hamad', 'omar', 'fatima'];
+        let currentSectionIndex = 0;
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('section-hidden');
+                    entry.target.classList.add('section-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+
+        startDemoBtn.addEventListener('click', () => {
+            document.getElementById('intro').classList.add('hidden');
+            document.getElementById(sections[0]).classList.remove('section-hidden');
+            observer.observe(document.getElementById(sections[0]));
+
+            for (let i = 1; i < sections.length; i++) {
+                const prevSection = document.getElementById(sections[i - 1]);
+                const currentSection = document.getElementById(sections[i]);
+                const nextButton = document.createElement('button');
+                nextButton.textContent = 'Next Profile';
+                nextButton.className = 'bg-blue-600 text-white font-semibold py-2 px-6 rounded-full shadow-lg hover:bg-blue-700 transition-all transform hover:scale-105 mt-8 mx-auto block';
+                nextButton.addEventListener('click', () => {
+                    currentSection.classList.remove('section-hidden');
+                    currentSection.scrollIntoView({ behavior: 'smooth' });
+                    observer.observe(currentSection);
+                    nextButton.remove();
+                });
+                prevSection.appendChild(nextButton);
+            }
+        });
+    </script>
+</body>
+</html>
